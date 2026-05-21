@@ -1,0 +1,21 @@
+{
+  "name": "tangeriness",
+  "displayName": "tangeriness",
+  "description": "color themes",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.116.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Green",
+        "uiTheme": "vs-dark",
+        "path": "./themes/green-color-theme.json"
+      }
+    ]
+  }
+}
